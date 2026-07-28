@@ -1,0 +1,3 @@
+anthropic.claude-code
+nyoomengineering.oxocarbon-vscode
+ronitgandhi.oxocarbonix

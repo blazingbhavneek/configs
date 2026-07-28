@@ -1,0 +1,7 @@
+*.bak
+*.pre-configs.bak
+*.swp
+*~
+.env
+*.token
+*.key

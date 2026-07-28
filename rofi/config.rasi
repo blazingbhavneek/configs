@@ -1,0 +1,23 @@
+configuration {
+    font: "JetBrainsMono Nerd Font 12";
+    show-icons: false;
+}
+* {
+    bg:     #161616;
+    bg-alt: #262626;
+    fg:     #f2f4f8;
+    accent: #33b1ff;
+    background-color: transparent;
+    text-color: @fg;
+}
+window { background-color: @bg; border: 2px; border-color: @accent; border-radius: 12px; width: 500px; padding: 12px; }
+mainbox { background-color: transparent; }
+inputbar { background-color: @bg-alt; padding: 10px; border-radius: 8px; margin: 0 0 10px 0; }
+prompt { text-color: @accent; margin: 0 8px 0 0; }
+entry { text-color: @fg; }
+listview { background-color: transparent; spacing: 4px; lines: 8; }
+element { background-color: @bg; text-color: @fg; padding: 8px; border-radius: 8px; }
+element normal normal { background-color: @bg; text-color: @fg; }
+element alternate normal { background-color: @bg; text-color: @fg; }
+element selected normal { background-color: @accent; text-color: @bg; }
+element-text { background-color: transparent; text-color: inherit; }
