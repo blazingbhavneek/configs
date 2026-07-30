@@ -2,11 +2,9 @@ configuration {
     font: "JetBrainsMono Nerd Font 12";
     show-icons: false;
 }
+// bg / bg-alt / fg / accent come from theme-set (regenerated per theme)
+@import "colors.rasi"
 * {
-    bg:     #161616;
-    bg-alt: #262626;
-    fg:     #f2f4f8;
-    accent: #33b1ff;
     background-color: transparent;
     text-color: @fg;
 }

@@ -1,0 +1,42 @@
+{
+  "dark": {
+    "mPrimary": "#3ddbd9",
+    "mOnPrimary": "#000000",
+    "mSecondary": "#33b1ff",
+    "mOnSecondary": "#000000",
+    "mTertiary": "#ff7eb6",
+    "mOnTertiary": "#000000",
+    "mError": "#ee5396",
+    "mOnError": "#000000",
+    "mSurface": "#000000",
+    "mOnSurface": "#ffffff",
+    "mSurfaceVariant": "#393939",
+    "mOnSurfaceVariant": "#dde1e6",
+    "mOutline": "#525252",
+    "mShadow": "#000000",
+    "mHover": "#393939",
+    "mOnHover": "#ffffff",
+    "terminal": {
+      "background": "#000000",
+      "foreground": "#ffffff",
+      "cursor": "#ffffff",
+      "selection": "#393939",
+      "color0": "#262626",
+      "color1": "#ee5396",
+      "color2": "#42be65",
+      "color3": "#ffe97b",
+      "color4": "#33b1ff",
+      "color5": "#ff7eb6",
+      "color6": "#3ddbd9",
+      "color7": "#dde1e6",
+      "color8": "#393939",
+      "color9": "#ee5396",
+      "color10": "#42be65",
+      "color11": "#ffe97b",
+      "color12": "#33b1ff",
+      "color13": "#ff7eb6",
+      "color14": "#3ddbd9",
+      "color15": "#ffffff"
+    }
+  }
+}

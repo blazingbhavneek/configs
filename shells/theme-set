@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Apply a color scheme to every installed shell (caelestia / DMS / noctalia).
+# Usage: theme-set <theme> [--amoled]
+#   themes: oxocarbon catppuccin-mocha tokyonight dracula monokai nord gruvbox
+exec python3 "$HOME/configs/shells/themes/theme-apply.py" "$@"

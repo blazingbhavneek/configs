@@ -5,3 +5,7 @@
 .env
 *.token
 *.key
+__pycache__/
+*.pyc
+# per-machine current theme selection (defaults to oxocarbon amoled when absent)
+shells/themes/.current

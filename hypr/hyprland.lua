@@ -369,9 +369,10 @@ hl.bind(mainMod .. " + SHIFT + Tab", hl.dsp.focus({ workspace = "e-1" }))
 ---- MY AUTOSTART ----
 ------------------
 hl.on("hyprland.start", function()
-  hl.exec_cmd("waybar")
   hl.exec_cmd("awww-daemon")
   hl.exec_cmd("sleep 2 && awww img /home/blaze/Pictures/wall.jpg")
+  -- Desktop shell (bar + control center). Switch with: shell-switch <caelestia|dms|noctalia>
+  hl.exec_cmd("sleep 1 && ~/configs/shells/shell-switch.sh caelestia")
 end)
 
 
@@ -381,10 +382,8 @@ end)
 -- Select region to clipboard
 -- Select region and save to ~/Pictures
 
--- Toggle waybar visibility
-
--- Toggle waybar: kill if running, else start
-hl.bind("SUPER + B", hl.dsp.exec_cmd("pkill waybar || waybar"))
+-- Toggle the active shell's top bar (caelestia / DMS / noctalia)
+hl.bind("SUPER + B", hl.dsp.exec_cmd("~/configs/shells/bar-toggle.sh"))
 
 -- Screenshot: PrtSc = select region to clipboard
 hl.bind("SUPER + SHIFT + P", hl.dsp.exec_cmd("grim -g \"$(slurp)\" - | wl-copy"))
@@ -393,3 +392,10 @@ hl.bind("SUPER + SHIFT + P", hl.dsp.exec_cmd("grim -g \"$(slurp)\" - | wl-copy")
 hl.env("QT_QPA_PLATFORMTHEME", "qt5ct")
 hl.env("GTK_THEME", "adw-gtk3-dark")
 
+
+-- Ambxst
+local ambxst_config = loadfile(os.getenv("HOME") .. "/.local/share/ambxst/hyprland.lua")
+if ambxst_config then ambxst_config() end
+
+-- OVERRIDES
+-- Down here you can write or source anything that you want to override from Ambxst's settings.

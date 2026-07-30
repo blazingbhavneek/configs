@@ -1,0 +1,23 @@
+{
+  "name": "Oxo",
+  "primary": "#3ddbd9",
+  "primaryText": "#000000",
+  "primaryContainer": "#124241",
+  "secondary": "#33b1ff",
+  "surfaceTint": "#3ddbd9",
+  "surface": "#000000",
+  "surfaceText": "#ffffff",
+  "surfaceVariant": "#1a1a1a",
+  "surfaceVariantText": "#bfbfbf",
+  "surfaceContainer": "#0d0d0d",
+  "surfaceContainerHigh": "#141414",
+  "surfaceContainerHighest": "#1a1a1a",
+  "surfaceContainerLowest": "#000000",
+  "surfaceContainerLow": "#0a0a0a",
+  "background": "#000000",
+  "backgroundText": "#ffffff",
+  "outline": "#525252",
+  "error": "#ee5396",
+  "warning": "#ffe97b",
+  "info": "#33b1ff"
+}
