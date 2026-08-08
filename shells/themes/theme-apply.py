@@ -15,6 +15,7 @@ normal dark background.
 """
 import json
 import os
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -235,9 +236,11 @@ def apply_noctalia(c):
         if not set_pal: out.append('custom_palette = "Oxo"')
     toml.write_text("\n".join(out)+"\n")
     # apply live via noctalia's own API if it's running
-    subprocess.run(["noctalia","msg","color-scheme-set","custom","Oxo"], capture_output=True, text=True)
-    subprocess.run(["noctalia","msg","config-reload"], capture_output=True, text=True)
-    return "written + msg color-scheme-set"
+    if shutil.which("noctalia"):
+        subprocess.run(["noctalia","msg","color-scheme-set","custom","Oxo"], capture_output=True, text=True)
+        subprocess.run(["noctalia","msg","config-reload"], capture_output=True, text=True)
+        return "written + msg color-scheme-set"
+    return "written (not installed)"
 
 def apply_ghostty(c):
     """Write a ghostty theme file; config points at 'current.conf'."""

@@ -26,7 +26,7 @@ hl.monitor({
     output   = "",
     mode     = "preferred",
     position = "auto",
-    scale    = 1,
+    scale    = 1.4,
 })
 
 
@@ -37,7 +37,7 @@ hl.monitor({
 -- Set programs that you use
 local terminal    = "ghostty"
 local fileManager = "nautilus"
-local menu        = "wofi --show drun"
+local menu        = "dms ipc call spotlight toggle"
 
 
 -------------------
@@ -372,7 +372,7 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("awww-daemon")
   hl.exec_cmd("sleep 2 && awww img /home/blaze/Pictures/wall.jpg")
   -- Desktop shell (bar + control center). Switch with: shell-switch <caelestia|dms|noctalia>
-  hl.exec_cmd("sleep 1 && ~/configs/shells/shell-switch.sh caelestia")
+  hl.exec_cmd("sleep 1 && ~/configs/shells/shell-switch.sh dms")
 end)
 
 

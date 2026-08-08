@@ -7,7 +7,6 @@ REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # repo-relative path  =>  live path
 declare -A MAP=(
   ["hypr/hyprland.lua"]="$HOME/.config/hypr/hyprland.lua"
-  ["rofi/config.rasi"]="$HOME/.config/rofi/config.rasi"
   ["ghostty/config"]="$HOME/.config/ghostty/config"
   ["ghostty/themes/oxocarbon.conf"]="$HOME/.config/ghostty/themes/oxocarbon.conf"
   ["gtk-3.0/settings.ini"]="$HOME/.config/gtk-3.0/settings.ini"
@@ -46,7 +45,7 @@ fi
 cat <<'EOF'
 
 Done. Install these separately (not tracked here):
-  apps:   hyprland rofi ghostty nwg-look blueman
+  apps:   hyprland ghostty nwg-look blueman
   shells: caelestia-shell caelestia-cli (AUR), dms-shell (extra), noctalia (source build)
   theme:  adw-gtk3   (recreates gtk-4.0/gtk.css + assets; theme name adw-gtk3-dark)
           then run nwg-look and click Apply.
